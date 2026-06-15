@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f6f2e8;
+  --foreground: #18201a;
+  --panel: #fffaf0;
+  --panel-strong: #f0e4d0;
+  --line: rgba(40, 55, 43, 0.16);
+  --leaf: #376b43;
+  --leaf-strong: #204a2b;
+  --berry: #b8464f;
+  --sun: #f2b84b;
+  --ink-soft: #5a6257;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-panel: var(--panel);
+  --color-panel-strong: var(--panel-strong);
+  --color-line: var(--line);
+  --color-leaf: var(--leaf);
+  --color-leaf-strong: var(--leaf-strong);
+  --color-berry: var(--berry);
+  --color-sun: var(--sun);
+  --color-ink-soft: var(--ink-soft);
+  --font-sans: var(--font-sans-local);
+  --font-mono: var(--font-mono-local);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: light;
+  background: var(--background);
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    linear-gradient(90deg, rgba(55, 107, 67, 0.045) 1px, transparent 1px),
+    linear-gradient(rgba(55, 107, 67, 0.04) 1px, transparent 1px),
+    radial-gradient(circle at 20% 0%, rgba(242, 184, 75, 0.18), transparent 26rem),
+    var(--background);
+  background-size: 28px 28px, 28px 28px, auto;
+  color: var(--foreground);
+  font-family:
+    Avenir Next,
+    Nunito Sans,
+    ui-sans-serif,
+    system-ui,
+    sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  touch-action: manipulation;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid rgba(184, 70, 79, 0.45);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: rgba(242, 184, 75, 0.42);
+}
+
+.bead-shadow {
+  box-shadow:
+    inset 0 2px 4px rgba(255, 255, 255, 0.45),
+    inset 0 -3px 7px rgba(0, 0, 0, 0.16),
+    0 1px 2px rgba(24, 32, 26, 0.15);
+}

@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -oE \"createSignedUploadUrl[^}]{0,400}\" /Users/victorchan/.claude/projects/-Users-victorchan-Documents-code-pinxiaodou/889facd4-a47d-4d28-93a1-0425012aeb8c/tool-results/bnb34ahqs.txt)",
+      "Bash(grep -oE \"uploadToSignedUrl[^}]{0,500}\" /Users/victorchan/.claude/projects/-Users-victorchan-Documents-code-pinxiaodou/889facd4-a47d-4d28-93a1-0425012aeb8c/tool-results/bnb34ahqs.txt)",
+      "Bash(grep -oE \"createSignedUploadUrl\\\\\\(e,n\\\\\\)\\\\{return this.handleOperation.{0,700}\" /Users/victorchan/.claude/projects/-Users-victorchan-Documents-code-pinxiaodou/889facd4-a47d-4d28-93a1-0425012aeb8c/tool-results/bnb34ahqs.txt)",
+      "Bash(grep -oE \"uploadToSignedUrl\\\\\\(e,t,n,r\\\\\\)\\\\{.{0,600}\" /Users/victorchan/.claude/projects/-Users-victorchan-Documents-code-pinxiaodou/889facd4-a47d-4d28-93a1-0425012aeb8c/tool-results/bnb34ahqs.txt)",
+      "Bash(grep -oE \"uploadOrUpdate\\\\\\(e,n,r,i\\\\\\)\\\\{.{0,900}\" /Users/victorchan/.claude/projects/-Users-victorchan-Documents-code-pinxiaodou/889facd4-a47d-4d28-93a1-0425012aeb8c/tool-results/bnb34ahqs.txt)",
+      "Bash(npm uninstall *)",
+      "Bash(npm run *)",
+      "Bash(git config *)"
+    ]
+  }
+}

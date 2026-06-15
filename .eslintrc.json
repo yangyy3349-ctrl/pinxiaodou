@@ -1,0 +1,11 @@
+{
+  "ignorePatterns": [
+    "svg/icons/*.tsx",
+    ".next/**",
+    "node_modules/**",
+    "extracted/**",
+    "out/**",
+    "build/**",
+    "next-env.d.ts"
+  ]
+}
